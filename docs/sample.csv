@@ -1,0 +1,6 @@
+sale_id,store,units,price,unit_cost
+S1,San Miguel,2,100,60
+S2,Miraflores,1,150,90
+S3,San Miguel,1,80,40
+S1,San Miguel,2,100,60
+S4,Miraflores,0,90,50
