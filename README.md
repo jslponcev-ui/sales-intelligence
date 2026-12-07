@@ -33,6 +33,12 @@ python report.py sample.csv
 
 The browser engine handles quoted fields, BOM, duplicates, invalid amounts, safe numeric limits and spreadsheet formula escaping on export. Browser data remains local; no third-party JavaScript is loaded. Test results are recorded in [GitHub Actions](https://github.com/jslponcev-ui/sales-intelligence/actions).
 
+## Browser evidence and performance
+
+[Successful Chromium run](https://github.com/jslponcev-ui/sales-intelligence/actions/runs/47735475783) includes a screenshot and a short execution recording in the `dashboard-browser-evidence` artifact. Tests exercise CSV upload, filters, export and reset.
+
+`node benchmark.js`: 10,000 synthetic sales, 20 stores, 5 repetitions. [CI benchmark](https://github.com/jslponcev-ui/sales-intelligence/actions/runs/47735849401): median 40.39 ms, range 18.29–49.53 ms, for parsing and aggregation only. Not a human time-savings measurement; hardware and input affect timings.
+
 ## Español
 
 La demostración permite importar ventas, detectar filas inválidas y duplicados, consultar indicadores por tienda, visualizar ventas y descargar el resumen en CSV. Utiliza datos ficticios y no requiere iniciar sesión. Se trata de un laboratorio de práctica asistido por IA, no de un sistema desplegado para un cliente.
