@@ -16,7 +16,7 @@ jobs:
           node-version: '22'
       - run: node --test test_dashboard.js
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
